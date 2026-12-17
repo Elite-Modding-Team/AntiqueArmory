@@ -1,0 +1,25 @@
+{
+  "armormodifier": "speedy_armor",
+  "text": [
+    {
+      "text": "Ajouter de la redstone à une pièce d'armure semble augmenter votre vitesse."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Les propriétés de la redstone qui donnent cette vitesse supplémentaire ne sont pas encore bien comprises."
+    }
+  ],
+  "effects": [
+    "Chaque poudre de redstone augmente légèrement la vitesse de déplacement",
+    "Se cumule avec les autres pièces d'armure et les bonus de déplacement",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

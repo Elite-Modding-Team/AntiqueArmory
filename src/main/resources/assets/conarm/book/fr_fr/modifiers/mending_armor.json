@@ -1,0 +1,19 @@
+{
+  "armormodifier": "mending_armor",
+  "text": [
+    {
+      "text": "De la mousse a poussé sur les bords usés de votre armure. L'enchanter avec de l'XP la fait fusionner avec l'armure et la restaure peu à peu."
+    }
+  ],
+  "effects": [
+    "Stocke l'XP récupérée",
+    "Répare lentement l'armure au fil du temps",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

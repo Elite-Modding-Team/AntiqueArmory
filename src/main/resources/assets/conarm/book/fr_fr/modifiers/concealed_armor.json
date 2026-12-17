@@ -1,0 +1,25 @@
+{
+  "armormodifier": "concealed_armor",
+  "text": [
+    {
+      "text": "Appliquer de l'encre invisible rend votre armure invisible à l'œil nu."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Purement cosmétique."
+    }
+  ],
+  "effects": [
+    "Rend votre armure invisible",
+    "Ne nécessite aucun modificateur",
+    "Incompatible avec la Cape du voyageur (invisibilité)"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

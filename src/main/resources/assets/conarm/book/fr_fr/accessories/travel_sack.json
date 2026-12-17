@@ -1,0 +1,16 @@
+{
+  "armormodifier": "travel_sack_armor",
+  "text": [
+    {
+      "text": "Aucun explorateur n'est complet sans un espace de stockage supplémentaire à ses côtés !"
+    }
+  ],
+  "effects": [
+    "Fournit 27 emplacements de stockage supplémentaires",
+    "Ouvre le sac à dos en appuyant sur une touche",
+    "1 seul accessoire par objet"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

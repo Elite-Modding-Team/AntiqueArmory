@@ -1,0 +1,25 @@
+{
+  "armormodifier": "shulkerweight_armor",
+  "text": [
+    {
+      "text": "Étaler un peu de fruit de chorus éclaté sur votre armure devrait vous donner un saut bien plus puissant."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Faites tout de même attention à l'atterrissage !"
+    }
+  ],
+  "effects": [
+    "Chaque fruit de chorus éclaté augmente légèrement le saut",
+    "Ne protège pas des dégâts de chute",
+    "Niveau unique"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "armormodifier": "travel_sneak_armor",
+  "text": [
+    {
+      "text": "Pour les explorateurs qui veulent se faufiler discrètement, cette cape permet de disparaître à la vue de tous."
+    }
+  ],
+  "effects": [
+    "Accorde l'invisibilité",
+    "Active ou désactive l'invisibilité en appuyant sur une touche",
+    "Consomme de la durabilité lorsque l'invisibilité est active",
+    "Incompatible avec le modificateur Dissimulée",
+    "1 seul accessoire par objet"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

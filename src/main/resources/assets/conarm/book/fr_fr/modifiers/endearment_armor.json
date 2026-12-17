@@ -1,0 +1,19 @@
+{
+  "armormodifier": "extramodifier",
+  "text": [
+    {
+      "text": "Vous êtes un aventurier aguerri, vous avez vaincu l'End et obtenu vos élytres. Que diriez-vous d'un modificateur supplémentaire pour montrer tout le chemin parcouru dans votre monde ?"
+    }
+  ],
+  "effects": [
+    "Ajoute un modificateur supplémentaire",
+    "Fait bon usage des têtes d'Ender Dragon",
+    "Ne nécessite aucun modificateur (évidemment !)"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

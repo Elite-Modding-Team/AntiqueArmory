@@ -1,0 +1,16 @@
+{
+  "armormodifier": "glowing_armor",
+  "text": [
+    {
+      "text": "Un peu de pierre lumineuse et un œil d'Ender magique. Évidemment, ça détecte le niveau de lumière."
+    }
+  ],
+  "effects": [
+    "Place une source de lumière lorsque le niveau de lumière est bas",
+    "Ne peut être utilisé que sur des bottes",
+    "Consomme de la durabilité"
+  ],
+  "demoArmor": [
+    "conarm:boots"
+  ]
+}

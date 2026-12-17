@@ -1,0 +1,16 @@
+{
+  "title":"Bienvenue",
+  "text": [
+    {
+      "text": "Bienvenue dans l'addendum de l'armurerie de Les matériaux et vous."
+    },
+    {
+      "text": "Si vous lisez ceci, c'est que vous êtes un forgeron intrépide désireux de découvrir le monde des armures. Ce guide vous accompagnera dans la création de l'armure parfaite. Vous y trouverez des informations sur les établis dont vous aurez besoin et sur la façon dont les différents matériaux et objets influencent le résultat de votre pièce d'armure.",
+      "paragraph": true
+    },
+    {
+      "text": "Au-delà de ces bases, le reste dépend de vous. Bonne forge !",
+      "paragraph": true
+    }
+  ]
+}

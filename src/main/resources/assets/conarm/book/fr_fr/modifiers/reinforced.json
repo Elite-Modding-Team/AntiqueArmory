@@ -1,0 +1,19 @@
+{
+  "armormodifier": "reinforced_armor",
+  "text": [
+    {
+      "text": "Ajouter une plaque renforcée à l'armure semble améliorer sa durabilité et la rendre plus solide."
+    }
+  ],
+  "effects": [
+    "Ajoute une chance de ne pas consommer de durabilité",
+    "Se cumule avec les niveaux précédents de Renforcé",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

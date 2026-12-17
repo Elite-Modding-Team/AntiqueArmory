@@ -1,0 +1,16 @@
+{
+  "armormodifier": "travel_goggles_armor",
+  "text": [
+    {
+      "text": "Avec ces lunettes, vous voyez les choses lointaines comme si elles étaient bien plus proches."
+    }
+  ],
+  "effects": [
+    "Permet de zoomer sur les paysages lointains",
+    "Active ou désactive le zoom en appuyant sur une touche",
+    "Only 1 accessory per item"
+  ],
+  "demoArmor": [
+    "conarm:helmet"
+  ]
+}

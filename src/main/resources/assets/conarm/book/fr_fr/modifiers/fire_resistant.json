@@ -1,0 +1,26 @@
+{
+  "armormodifier": "fire_resistant_armor",
+  "text": [
+    {
+      "text": "Recouvrir votre armure d'un matériau résistant au feu vous rendra plus difficile à brûler."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "C'est juste de la science."
+    }
+  ],
+  "effects": [
+    "Réduit les dégâts du feu et de la lave",
+    "Ne nécessite que 1 modificateur",
+    "Not compatible with other resists",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

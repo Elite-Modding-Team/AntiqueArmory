@@ -1,0 +1,26 @@
+{
+  "armormodifier": "projectile_resistant_armor",
+  "text": [
+    {
+      "text": "Fixer des plaques plus aérodynamiques à votre armure devrait réduire les dégâts des projectiles."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Faites-nous confiance sur ce point."
+    }
+  ],
+  "effects": [
+    "Réduit les dégâts des projectiles",
+    "Ne nécessite que 1 modificateur",
+    "Incompatible avec les autres résistances",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "armormodifier": "soulbound_armor",
+  "text": [
+    {
+      "text": "Un accord parfait. Vous aimez votre armure. Même la mort ne peut vous en séparer."
+    }
+  ],
+  "effects": [
+    "L'armure reste dans votre inventaire après la mort",
+    "Utilisation unique",
+    "Ne nécessite PAS de modificateur"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "armormodifier": "frostwalker_armor",
+  "text": [
+    {
+      "text": "Fixer des semelles ultra-froides à vos pieds pourrait suffire à geler l'eau."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Peut-être qu'en recommençant, ce serait plus puissant ?"
+    }
+  ],
+  "effects": [
+    "Gèle l'eau à proximité",
+    "Annule les dégâts en marchant sur des surfaces brûlantes",
+    "Ne peut être appliqué qu'aux bottes",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:boots"
+  ]
+}
