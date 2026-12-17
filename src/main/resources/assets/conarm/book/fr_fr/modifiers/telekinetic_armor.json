@@ -1,0 +1,23 @@
+{
+  "armormodifier": "telekinetic_armor",
+  "text": [
+    {
+      "text": "Fixer ce gantelet de longue portée devrait vous donner des pouvoirs magiques."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Plus précisément, vous pourrez atteindre les choses de plus loin."
+    }
+  ],
+  "effects": [
+    "Augmente la distance d'atteinte",
+    "Ne peut être appliqué qu'aux plastrons",
+    "Incompatible avec Puissance ou Dextérité",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

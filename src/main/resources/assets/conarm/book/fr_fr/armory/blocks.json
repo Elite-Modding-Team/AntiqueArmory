@@ -1,0 +1,16 @@
+{
+  "title": "Établi et Forge d'armure",
+  "text": [
+    {
+      "text": "Pour fabriquer des pièces d'armure, vous aurez besoin de deux nouveaux types d'établis : l'Établi d'armure et la Forge d'armure."
+    },
+    {
+      "text": "L'Établi d'armure est la table d'initiation à la fabrication d'armures. Il permet de fabriquer des armures, de les réparer et de remplacer des pièces, mais pas de modifier l'armure au-delà de sa forme de base.",
+      "paragraph": true
+    },
+    {
+      "text": "La Forge d'armure est la version améliorée de l'Établi d'armure : elle permet enfin de modifier l'armure pour en libérer tout le potentiel.",
+      "paragraph": true
+    }
+  ]
+}

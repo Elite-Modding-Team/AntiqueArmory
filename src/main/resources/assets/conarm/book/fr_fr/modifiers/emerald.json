@@ -1,0 +1,19 @@
+{
+  "armormodifier": "emerald_armor",
+  "text": [
+    {
+      "text": "Recouvrir votre armure d'émeraude augmente sa résistance et suscite la jalousie des villageois."
+    }
+  ],
+  "effects": [
+    "+50 % de durabilité de base",
+    "Utilisation unique",
+    "Scandaleux !"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

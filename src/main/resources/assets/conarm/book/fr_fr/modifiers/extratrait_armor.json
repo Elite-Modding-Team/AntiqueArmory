@@ -1,0 +1,17 @@
+{
+  "armormodifier": "extratrait_armor",
+  "text": [
+    {
+      "text": "Prenez une pièce d'armure et gaufrez-la directement sur votre armure ! L'armure acquiert les propriétés de la pièce, mais pas ses statistiques."
+    }
+  ],
+  "effects": [
+    "Ajoute les propriétés d'une autre pièce",
+    "Les propriétés sont équivalentes à un remplacement de la pièce",
+    "Le gaufrage est définitif et ne peut pas être modifié",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

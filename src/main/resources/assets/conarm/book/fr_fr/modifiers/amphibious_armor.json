@@ -1,0 +1,17 @@
+{
+  "armormodifier": "amphibious_armor",
+  "text": [
+    {
+      "text": "Combiner des cristaux de prismarine et du verre devrait créer une sorte de poche d'air portative sur votre casque, qui vous permettra de respirer sous l'eau."
+    }
+  ],
+  "effects": [
+    "Stocke de l'oxygène au fil du temps lorsqu'il est équipé",
+    "Utilise l'oxygène stocké sous l'eau",
+    "Ne peut être appliqué qu'aux casques",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:helmet"
+  ]
+}

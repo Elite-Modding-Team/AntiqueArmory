@@ -1,0 +1,23 @@
+{
+  "armormodifier": "soul_sight_armor",
+  "text": [
+    {
+      "text": "En modifiant vos lunettes avec les bons objets, vous pouvez obtenir la vision des âmes au lieu du zoom."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Avec ces lunettes, vous voyez les âmes des êtres proches."
+    }
+  ],
+  "effects": [
+    "Permet à celui qui les porte de voir les âmes proches",
+    "Active ou désactive la vision des âmes en appuyant sur une touche",
+    "Uses durability for active soul sight",
+    "1 seul accessoire par objet"
+  ],
+  "demoArmor": [
+    "conarm:helmet"
+  ]
+}

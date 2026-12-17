@@ -1,0 +1,19 @@
+{
+  "armormodifier": "parasitic_armor",
+  "text": [
+    {
+      "text": "Fixer un os de squelette wither à votre armure lui confère des capacités parasites."
+    }
+  ],
+  "effects": [
+    "Vous vole de la vie pour se réparer",
+    "Ne vous tuera pas et ne prélève qu'en cas de besoin",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "armormodifier": "powerful_armor",
+  "text": [
+    {
+      "text": "Fixer ce gantelet de puissance devrait augmenter globalement la puissance d'attaque."
+    }
+  ],
+  "effects": [
+    "Augmente les dégâts d'attaque",
+    "Ne peut être appliqué qu'aux plastrons",
+    "Incompatible avec Télékinétique ou Dextérité",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

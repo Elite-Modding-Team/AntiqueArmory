@@ -1,0 +1,26 @@
+{
+  "armormodifier": "blast_resistant_armor",
+  "text": [
+    {
+      "text": "Renforcer votre armure avec des plaques résistantes aux explosions vous permettra sûrement de mieux y résister."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Pas besoin de ciment, probablement."
+    }
+  ],
+  "effects": [
+    "Reduces damage from explosions",
+    "Ne nécessite que 1 modificateur",
+    "Incompatible avec les autres résistances",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

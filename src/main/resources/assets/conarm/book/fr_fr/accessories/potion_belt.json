@@ -1,0 +1,17 @@
+{
+  "armormodifier": "potion_belt_armor",
+  "text": [
+    {
+      "text": "En modifiant votre ceinture avec les bons objets, vous pouvez stocker davantage de potions au lieu de changer de barre d'accès rapide."
+    }
+  ],
+  "effects": [
+    "Stocke 7 emplacements de potions",
+    "Les potions peuvent s'empiler jusqu'à 4 fois par emplacement dans la ceinture",
+    "Ouvre le rangement des potions en appuyant sur une touche",
+    "Only 1 accessory per item"
+  ],
+  "demoArmor": [
+    "conarm:leggings"
+  ]
+}

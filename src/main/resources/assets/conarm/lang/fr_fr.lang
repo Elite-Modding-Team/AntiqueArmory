@@ -1,0 +1,311 @@
+#################
+#     Config    #
+#################
+conarm.general.spawnwithbook=Apparaître avec le livre
+conarm.general.spawnwithbook.tooltip=Mettre à true pour donner un Livre de l'armurerie aux joueurs qui entrent dans un monde pour la première fois
+conarm.general.compactview=Interface compacte
+conarm.general.compactview.tooltip=Mettre à true pour désactiver le panneau d'aperçu de l'armure dans l'interface de l'Établi d'armure/de la Forge d'armure
+
+conarm.general.leveling.newarmorminmodifiers=Nombre initial de modificateurs
+conarm.general.leveling.newarmorminmodifiers.tooltip=Réduit le nombre de modificateurs d'une armure neuve si la valeur est inférieure au nombre normal de modificateurs qu'aurait l'armure.
+conarm.general.leveling.maximumlevels=Niveaux maximum
+conarm.general.leveling.maximumlevels.tooltip=Nombre maximum de niveaux atteignables. Si la valeur est 0 ou moins, il n'y a aucune limite.
+conarm.general.leveling.basexp=XP de base requise
+conarm.general.leveling.basexp.tooltip=XP de base nécessaire pour l'armure
+conarm.general.leveling.levelingmultiplier=Multiplicateur de niveau
+conarm.general.leveling.levelingmultiplier.tooltip=Multiplicateur appliqué à l'expérience nécessaire pour chaque niveau
+conarm.general.leveling.xpgaincap=Plafond de gain d'XP
+conarm.general.leveling.xpgaincap.tooltip=Quantité maximale d'XP qu'un seul coup peut donner
+conarm.general.leveling.damagetoxp=Multiplicateur dégâts vers XP
+conarm.general.leveling.damagetoxp.tooltip=Multiplicateur servant à calculer l'XP à partir des dégâts (par ex. 0.25 signifie que 25 % des dégâts sont donnés en XP)
+
+#################
+#     Blocks    #
+#################
+tile.conarm.armorforge.name=Forge d'armure
+tile.conarm.armorstation.name=Établi d'armure
+tile.conarm.soft_obsidian.name=Obsidienne instable
+
+#################
+#     Items     #
+#################
+item.conarm.book.name=Les matériaux et vous - Addendum de l'armurerie
+item.conarm.book.tooltip=L'addendum du livre dont tout forgeron a besoin\npar C4
+
+item.conarm.polishing_kit.name=Kit de polissage
+item.conarm.polishing_kit.tooltip=À combiner avec du sable\nAméliore votre armure au niveau de robustesse du matériau.
+
+item.conarm.travel_belt_base.name=Ceinture du voyageur (base)
+item.conarm.travel_belt.name=Ceinture du voyageur (stockage)
+item.conarm.travel_potion.name=Ceinture du voyageur (alchimie)
+item.conarm.travel_sack.name=Sac à dos du voyageur
+item.conarm.travel_goggles_base.name=Lunettes du voyageur (base)
+item.conarm.travel_goggles.name=Lunettes du voyageur (zoom)
+item.conarm.travel_night.name=Lunettes du voyageur (vision nocturne)
+item.conarm.travel_soul.name=Lunettes du voyageur (vision des âmes)
+item.conarm.travel_cloak.name=Cape du voyageur (base)
+item.conarm.travel_sneak.name=Cape du voyageur (invisibilité)
+item.conarm.travel_slowfall.name=Cape du voyageur (chute lente)
+
+item.conarm.resist_mat.name=Résistance
+item.conarm.resist_mat.tooltip=Modificateur de résistance
+item.conarm.resist_mat_fire.name=Résistance au feu
+item.conarm.resist_mat_fire.tooltip=Modificateur de résistance au feu
+item.conarm.resist_mat_blast.name=Résistance aux explosions
+item.conarm.resist_mat_blast.tooltip=Modificateur de résistance aux explosions
+item.conarm.resist_mat_proj.name=Résistance aux projectiles
+item.conarm.resist_mat_proj.tooltip=Modificateur de résistance aux projectiles
+
+item.conarm.gauntlet_mat.name=Gantelet (base)
+item.conarm.gauntlet_mat_attack.name=Gantelet de puissance
+item.conarm.gauntlet_mat_attack.tooltip=Modificateur de puissance
+item.conarm.gauntlet_mat_speed.name=Gantelet de dextérité
+item.conarm.gauntlet_mat_speed.tooltip=Modificateur de dextérité
+item.conarm.gauntlet_mat_reach.name=Gantelet de longue portée
+item.conarm.gauntlet_mat_reach.tooltip=Modificateur télékinétique
+
+item.conarm.invisible_ink.name=Encre invisible
+item.conarm.invisible_ink.tooltip=Modificateur de dissimulation
+
+item.conarm.frosty_soles.name=Semelles glaciales
+item.conarm.frosty_soles.tooltip=Modificateur glacial
+
+#################
+#      GUI      #
+#################
+gui.armorforge.name=Forge d'armure
+gui.armorstation.name=Établi d'armure
+gui.armorstation.preview=Aperçu
+gui.armorstation.repair=Le principal moyen de réparer ou de modifier votre armure. Placez une armure et un matériau à gauche pour commencer.
+gui.armorstation.deconstruct=Démonter
+gui.armorstation.deconstruct.info=Placez une armure dans l'emplacement de sortie à droite pour la démonter si l'armure :\n- n'est pas endommagée\n- peut être fabriquée sur la table actuelle\n- n'est pas un artefact scellé (Tinkers' Evolution)\n- a assez d'XP (Tinkers' Tool Leveling)
+
+gui.error.modifier_on_station=Les modificateurs ne peuvent être appliqués que sur la Forge d'armure.
+gui.warning.deconstruct_armor=§cDémonter cette armure détruira tous les modificateurs et toutes les propriétés !
+
+#################
+#     Armor     #
+#################
+appearance.classic.name=Classique
+
+item.conarm.helmet.name=Casque
+item.conarm.helmet.desc=Le Casque protège votre tête des dangers.\nVision améliorée vendue séparément.
+item.conarm.chestplate.name=Plastron
+item.conarm.chestplate.desc=Le Plastron aide à prévenir les blessures au torse.
+item.conarm.leggings.name=Jambières
+item.conarm.leggings.desc=Les Jambières sont parfaites pour garder vos jambes saines et sauves.
+item.conarm.boots.name=Bottes
+item.conarm.boots.desc=Les Bottes vous évitent à jamais de vous cogner les orteils.
+
+item.conarm.armor_trim.name=Garniture d'armure
+item.conarm.helmet_core.name=Noyau de casque
+item.conarm.chest_core.name=Noyau de plastron
+item.conarm.leggings_core.name=Noyau de jambières
+item.conarm.boots_core.name=Noyau de bottes
+item.conarm.armor_plate.name=Plaques d'armure
+
+#################
+#  Keybindings  #
+#################
+key.conarm.category=Accessoires de Construct's Armory
+key.conarm.toggle_boots.desc=Bottes
+key.conarm.toggle_chest.desc=Plastron
+key.conarm.toggle_helm.desc=Casque
+key.conarm.toggle_leg.desc=Jambières
+
+#################
+#     Traits    #
+#################
+modifier.absorbent_armor.name=Absorbant
+modifier.absorbent_armor.desc=§oPlus absorbant que les autres marques.§r\nVotre armure devient plus solide dans l'eau et sous la pluie.
+modifier.alien_armor.name=modifier.alien.name
+modifier.alien_armor.desc=modifier.alien.desc
+modifier.ambitious_armor.name=Ambitieux
+modifier.ambitious_armor.desc=§oEn route vers la gloire !§r\nVous gagnez de l'XP supplémentaire.
+modifier.aridiculous_armor.name=modifier.aridiculous.name
+modifier.aridiculous_armor.desc=§oMontez le chauffage !§r\nL'armure est plus efficace dans les environnements plus chauds.
+modifier.aquaspeed_armor.name=Aquarapide
+modifier.aquaspeed_armor.desc=§oÇa devient humide ici !§r\nL'armure n'est pas gênée par l'eau et adore les soirées pluvieuses.
+modifier.autoforge_armor.name=Autoforge
+modifier.autoforge_armor.desc=§oSi chaud qu'elle se répare toute seule !§r\nL'armure se répare d'elle-même dans le feu.
+modifier.baconlicious_armor.name=modifier.baconlicious.name
+modifier.baconlicious_armor.desc=§oDU BACON !§r\nÊtre touché donne parfois du bacon.
+modifier.blessed_armor.name=Bénie
+modifier.blessed_armor.desc=§oMorts-vivants, prenez garde.§r\nAffaiblit les morts-vivants au contact.
+modifier.bouncy_armor.name=Rebondissante
+modifier.bouncy_armor.desc=§oToujours un château gonflable !§r\nVotre armure a tendance à rebondir un peu partout.
+modifier.calcic_armor.name=Calcique
+modifier.calcic_armor.desc=§oPour des os plus solides.§r\nLe lait régénère à la fois vous et votre armure.
+modifier.cheap_armor.name=modifier.cheap.name
+modifier.cheap_armor.desc=§oPlus de résultats pour votre argent !§r\nAugmente la durabilité regagnée lors de la réparation de l'armure.
+modifier.cheapskate_armor.name=modifier.cheapskate.name
+modifier.cheapskate_armor.desc=§oC'est peut-être une contrefaçon !§r\nLa pierre, c'est nul. Votre armure a moins de durabilité.
+modifier.combustible_armor.name=Combustible
+modifier.combustible_armor.desc=§oCette armure est en feeeu !§r\nEnflamme les créatures alentour lorsqu'elle brûle.
+modifier.dense_armor.name=modifier.dense.name
+modifier.dense_armor.desc=§oDur... plus dur.§r\nVotre armure dure plus longtemps lorsqu'elle a moins de durabilité.
+modifier.desperation_armor.name=Désespoir
+modifier.desperation_armor.desc=§oFausse alerte !§r\nVotre armure devient plus solide lorsque votre santé est inférieure à la moitié de votre santé maximale.
+modifier.depth_explorer_armor.name=Explorateur des profondeurs
+modifier.depth_explorer_armor.desc=§oVoyage au centre de la terre !§r\nVotre armure devient plus solide loin sous terre.
+modifier.dramatic_armor.name=Dramatique
+modifier.dramatic_armor.desc=§oQuelle poussée d'adrénaline !§r\nPourrait vous sauver in extremis ? Qui sait !
+modifier.duritos_ranch_armor.name=modifier.duritos.name
+modifier.duritos_ranch_armor.desc=§oN'a pas aussi bon goût que ça en a l'air.§r\nVotre armure dure plus longtemps... la plupart du temps.
+modifier.ecological_armor.name=modifier.ecological.name
+modifier.ecological_armor.desc=modifier.ecological.desc
+modifier.enderport_armor.name=Enderport
+modifier.enderport_armor.desc=§oJuste à temps !§r\nPeut vous téléporter hors des situations dangereuses.
+modifier.featherweight_armor.name=Poids plume
+modifier.featherweight_armor.desc=§oLéger comme une plume.§r\nVous êtes si léger que vous subissez moins de dégâts de chute.
+modifier.heavy_armor.name=modifier.heavy.name
+modifier.heavy_armor.desc=§oVous faites de la muscu ?§r\nRéduit le recul.
+modifier.indomitable_armor.name=Indomptable
+modifier.indomitable_armor.desc=§oN'abandonnez jamais !§r\nRend votre armure plus efficace.
+modifier.infernal_armor.name=Infernale
+modifier.infernal_armor.desc=§oLa dernière mode démoniaque.§r\nProtection supplémentaire contre les monstres extérieurs au Nether.
+modifier.infernal_armor.extra=Hors Nether : +%s
+modifier.invigorating_armor.name=Revigorante
+modifier.invigorating_armor.desc=§oÇa fait du bien !§r\nVous vous sentez, on ne sait comment, en meilleure santé.
+modifier.lightweight_armor.name=modifier.lightweight.name
+modifier.lightweight_armor.desc=§oRapide comme le vent !§r\nAugmente votre vitesse de déplacement globale.
+modifier.lightweight_armor.extra=Bonus de vitesse : +%s
+modifier.magnetic_armor.name=modifier.magnetic.name
+modifier.magnetic_armor.desc=§oUne armure attirante !§r\nLes objets ne peuvent s'empêcher d'être attirés vers vous.
+modifier.mundane_armor.name=Banale
+modifier.mundane_armor.desc=§oLes armes, c'est pour les nuls !§r\nProtection bonus contre les attaquants à mains nues.
+modifier.mundane1_armor.extra=Contre mains nues : +%s
+modifier.petravidity_armor.name=Pétravidité
+modifier.petravidity_armor.desc=§oTant de pierre, il faut tout voir !§r\nVotre armure adore la pierre et fonctionne mieux à proximité.
+modifier.prideful_armor.name=Orgueilleuse
+modifier.prideful_armor.desc=§oC'est quoi, le narcissisme ?§r\nVous êtes plus résistant après avoir été attaqué, au prix de la durabilité.
+modifier.rough_armor.name=Rugueuse
+modifier.rough_armor.desc=§oMerci de ne pas toucher.§r\nBlesse les attaquants au contact selon la durabilité.
+modifier.rough_armor.extra=Dégâts de rugosité : +%s
+modifier.shielding_armor.name=Protectrice
+modifier.shielding_armor.desc=§oMoins spéciale maintenant, hein ?§r\nProtection supplémentaire contre les attaques magiques.
+modifier.slimey_armor.name=modifier.slimey.name
+modifier.slimey_armor.desc=modifier.slimey.desc
+modifier.skeletal_armor.name=Squelettique
+modifier.skeletal_armor.desc=§oSolide comme... des os ?§r\nRend votre armure plus robuste.
+modifier.spiny_armor.name=Épineuse
+modifier.spiny_armor.desc=§oCe sont des épines, pas des piques !§r\nÊtre blessé inflige des dégâts à l'attaquant, au prix de la durabilité.
+modifier.steady_armor.name=Stable
+modifier.steady_armor.desc=§oTenez bon !§r\nMoins de recul pour vous, plus pour votre attaquant.
+modifier.subterranean_armor.name=Souterraine
+modifier.subterranean_armor.desc=§oIl faut descendre plus profond !§r\nVotre armure est plus durable sous le niveau de la mer.
+modifier.superhot_armor.name=Superchaude
+modifier.superhot_armor.desc=§oSUPER. CHAUD.§r\nVous courez plus vite lorsque vous êtes en feu !
+modifier.tasty_armor.name=modifier.tasty.name
+modifier.tasty_armor.desc=§oMiam miam§r\nÇa sent si bon... Vous préféreriez manger votre armure plutôt que mourir de faim.
+modifier.vengeful_armor.name=Vengeresse
+modifier.vengeful_armor.desc=§oIls vont payer !§r\nVos attaquants ne se sentiront peut-être pas très bien après vous avoir frappé.
+modifier.voltaic_armor.name=Voltaïque
+modifier.voltaic_armor.desc=§oBiribiri !§r\nÊtre touché charge votre armure. Une fois pleinement chargée, soyez touché à nouveau pour la décharger et blesser toutes les créatures alentour.
+
+#################
+#   Modifiers   #
+#################
+modifier.amphibious_armor.name=Amphibie
+modifier.amphibious_armor.desc=§oLa mode sous-marine.§r\nVous permet de respirer sous l'eau pendant un temps limité.
+modifier.amphibious_armor.extra=Oxygène stocké : %d
+modifier.blast_resistant_armor.name=Résistance aux explosions
+modifier.blast_resistant_armor.desc=§oMettez-vous à couvert !§r\nProtection supplémentaire contre les explosions.
+modifier.concealed_armor.name=Dissimulée
+modifier.concealed_armor.desc=§oQu'est-ce que vous portez ?§r\nVotre armure devient invisible.
+modifier.diamond_armor.name=modifier.diamond.name
+modifier.diamond_armor.desc=modifier.diamond.desc
+modifier.dexterous_armor.name=Dextérité
+modifier.dexterous_armor.desc=§oLe plus habile des tours de main.§r\nVitesse d'attaque augmentée.
+modifier.emerald_armor.name=modifier.emerald.name
+modifier.emerald_armor.desc=modifier.emerald.desc
+modifier.extratrait_armor.name=modifier.extratrait.name
+modifier.extratrait_armor.desc=modifier.extratrait.desc
+modifier.fire_resistant_armor.name=Résistance au feu
+modifier.fire_resistant_armor.desc=§oL'immolation, c'est mal.§r\nProtection supplémentaire contre le feu.
+modifier.frostwalker_armor.name=Glaciale
+modifier.frostwalker_armor.desc=§oRestez toujours glacial.§r\nVos pieds sont si froids qu'ils gèlent l'eau autour de vous.
+modifier.glowing_armor.name=Lumineuse
+modifier.glowing_armor.desc=§oBrillez de mille feux§r\nQuand il fait trop sombre, vos bottes sacrifient une partie d'elles-mêmes pour éclairer votre chemin.
+modifier.high_stride_armor.name=Grande enjambée
+modifier.high_stride_armor.desc=§oSauter, c'est pour les barbares.§r\nVous pouvez monter des marches plus hautes.
+modifier.incognito_armor.name=Incognito
+modifier.incognito_armor.desc=§oEffacés au lavage !§r\nMasque les modificateurs pour une apparence épurée.
+modifier.mending_armor.name=modifier.mending_moss.name
+modifier.mending_armor.desc=§oElle est vivante !§r\nL'XP ramassée est stockée dans l'armure. Elle l'utilisera lentement pour régénérer sa durabilité.
+modifier.mending_armor.extra=XP stockée : %d
+modifier.parasitic_armor.name=Parasite
+modifier.parasitic_armor.desc=§oEnsemble pour toujouuurs...§r\nVotre armure se nourrit de vous pour se réparer.
+modifier.polished_armor.name=Polie
+modifier.polished_armor.desc=§oPlus c'est brillant, mieux c'est !§r\nRobustesse augmentée au même niveau que %s.
+modifier.powerful_armor.name=Puissance
+modifier.powerful_armor.desc=§oMa main brûle d'un rouge... enfin, d'un blanc rougeâtre !§r\nDégâts d'attaque augmentés.
+modifier.projectile_resistant_armor.name=Résistance aux projectiles
+modifier.projectile_resistant_armor.desc=§oApprochez, bande de lâches !§r\nProtection supplémentaire contre les attaques à distance.
+modifier.reinforced_armor.name=modifier.reinforced.name
+modifier.reinforced_armor.desc=modifier.reinforced.desc
+modifier.reinforced_armor.extra=Renforcement : %s
+modifier.resistant_armor.name=Résistance
+modifier.resistant_armor.desc=§oPlus dur, plus fort !§r\nProtection supplémentaire contre toutes les attaques.
+modifier.shulkerweight_armor.name=Poids shulker
+modifier.shulkerweight_armor.desc=§oRegardez, là-haut dans le ciel !§r\nAugmente votre puissance de saut.
+modifier.soulbound_armor.name=modifier.soulbound.name
+modifier.soulbound_armor.desc=§oUn joyeux couple !§r\nVous aimez votre armure. Même la mort ne peut vous séparer.
+modifier.speedy_armor.name=Véloce
+modifier.speedy_armor.name2=Plus véloce
+modifier.speedy_armor.name3=Le plus véloce
+modifier.speedy_armor.desc=§oIl faut aller vite !§r\nAugmente votre vitesse de déplacement globale.
+modifier.speedy_armor.extra=Bonus de vitesse : +%s
+modifier.sticky_armor.name=Collante
+modifier.sticky_armor.desc=§oEnlevez-la, enlevez-la !§r\nRalentit quiconque vous attaque.
+modifier.telekinetic_armor.name=Télékinétique
+modifier.telekinetic_armor.desc=§oPlus limité par la réalité.§r\nVous pouvez atteindre plus loin.
+
+#################
+#  Accessories  #
+#################
+modifier.travel_belt_armor.name=Ceinture du voyageur (stockage)
+modifier.travel_belt_armor.desc=§oEntraînement de force !§r\nVous donne une seconde barre d'accès rapide.
+modifier.potion_belt_armor.name=Ceinture du voyageur (alchimie)
+modifier.potion_belt_armor.desc=§oPour les amateurs de potions.§r\nVous donne un rangement spécial pour les potions.
+modifier.travel_sack_armor.name=Sac à dos du voyageur
+modifier.travel_sack_armor.desc=§oGardez vos objets de valeur ensemble !§r\nVous donne un second espace de stockage.
+modifier.travel_sneak_armor.name=Cape du voyageur (invisibilité)
+modifier.travel_sneak_armor.desc=§oFurtif, furtif~§r\nVous rend invisible.
+modifier.travel_slowfall_armor.name=Cape du voyageur (chute lente)
+modifier.travel_slowfall_armor.desc=§oLaissez le vent vous porter.§r\nVous tombez beaucoup plus lentement.
+modifier.travel_goggles_armor.name=Lunettes du voyageur (zoom)
+modifier.travel_goggles_armor.desc=§oDroit à travers votre armure.§r\nVous pouvez zoomer sur les paysages lointains.
+modifier.night_vision_armor.name=Lunettes du voyageur (vision nocturne)
+modifier.night_vision_armor.desc=§oJe suis la nuit.§r\nVous voyez dans le noir.
+modifier.soul_sight_armor.name=Lunettes du voyageur (vision des âmes)
+modifier.soul_sight_armor.desc=§oLe cœur est une grande force.§r\nVous voyez les âmes des créatures proches.
+
+accessory.head.tooltip=Accessoire de casque
+accessory.chest.tooltip=Accessoire de plastron
+accessory.legs.tooltip=Accessoire de jambières
+accessory.feet.tooltip=Accessoire de bottes
+accessory.toggle.tooltip=État : %s
+accessory.toggle.active=Actif
+accessory.toggle.inactive=Inactif
+
+#################
+#     Stats     #
+#################
+stat.core.name=Noyau
+stat.core.durability.name=Durabilité
+stat.core.durability.desc=Valeur de base pour les calculs de durabilité.\nC'est généralement une part importante de la durabilité globale d'une pièce d'armure.
+stat.core.defense.name=Défense
+stat.core.defense.desc=La défense d'un matériau.\nL'armure dépend à la fois de la valeur de défense et de l'emplacement.
+
+stat.plates.name=Plaques
+stat.plates.modifier.name=Modificateur
+stat.plates.modifier.desc=À quel point le matériau est adapté pour faire des plaques d'armure.\nLa durabilité totale de l'armure sera multipliée par cette valeur.
+stat.plates.durability.name=stat.core.durability.name
+stat.plates.durability.desc=La résistance du matériau à l'usure.\nLe multiplicateur de durabilité de l'armure sera modifié de cette valeur.
+stat.plates.toughness.name=Robustesse
+stat.plates.toughness.desc=Le nombre de points de robustesse d'une pièce d'armure.
+
+stat.trim.name=Garniture
+stat.trim.durability.name=stat.core.durability.name
+stat.trim.durability.desc=De combien la garniture modifie le multiplicateur de durabilité de l'armure.

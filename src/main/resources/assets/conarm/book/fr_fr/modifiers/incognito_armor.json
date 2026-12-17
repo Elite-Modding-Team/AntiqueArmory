@@ -1,0 +1,20 @@
+{
+  "armormodifier": "incognito",
+  "text": [
+    {
+      "text": "C'est plus la réalité qu'une illusion ! Pour le forgeron aguerri qui veut des atouts ingénieux mais une apparence soignée."
+    }
+  ],
+  "effects": [
+    "Masque visuellement tous les modificateurs",
+    "Ne masque PAS les accessoires",
+    "Fait bon usage des éponges mouillées",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

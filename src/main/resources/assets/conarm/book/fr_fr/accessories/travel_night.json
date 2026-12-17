@@ -1,0 +1,23 @@
+{
+  "armormodifier": "night_vision_armor",
+  "text": [
+    {
+      "text": "En modifiant vos lunettes avec les bons objets, vous pouvez obtenir la vision nocturne au lieu du zoom."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Avec ces lunettes, vous voyez clairement même dans les endroits les plus sombres."
+    }
+  ],
+  "effects": [
+    "Donne la vision nocturne à celui qui les porte",
+    "Active ou désactive la vision nocturne en appuyant sur une touche",
+    "Consomme de la durabilité lorsque la vision nocturne est active",
+    "1 seul accessoire par objet"
+  ],
+  "demoArmor": [
+    "conarm:helmet"
+  ]
+}

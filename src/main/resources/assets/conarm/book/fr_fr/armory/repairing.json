@@ -1,0 +1,17 @@
+{
+  "title": "Réparation",
+  "image": {
+    "file": "conarm:textures/gui/book/repair.png",
+    "width": 136,
+    "height": 70
+  },
+  "text": [
+    {
+      "text": "Vous vous souvenez de comment réparer les outils ? C'est pareil pour les pièces d'armure. Placez simplement la pièce d'armure dans un établi ou une forge d'armure et ajoutez des objets équivalents au noyau de l'armure."
+    },
+    {
+      "text": "Pour réparer en déplacement, utilisez simplement un kit de polissage d'armure comme vous utiliseriez un kit d'affûtage d'outil.",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "armor": "chestplate",
+  "text": [
+    {
+      "text": "Le Casque, le Plastron, les Jambières et les Bottes sont vos pièces d'armure de protection de base."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Ces pièces réduisent les dégâts que vous subissez. Plutôt simple."
+    }
+  ],
+  "properties": [
+    "Armure de protection de base",
+    "Il y en a une pour chaque partie du corps",
+    "Vous protège des dégâts"
+  ]
+}

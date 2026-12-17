@@ -1,0 +1,17 @@
+{
+  "armormodifier": "travel_belt_armor",
+  "text": [
+    {
+      "text": "Avec cette ceinture, vous pouvez changer d'objets à la volée. Pratique !"
+    }
+  ],
+  "effects": [
+    "Stocke une seconde barre d'accès rapide vers laquelle basculer",
+    "Change de barre d'accès rapide en appuyant sur une touche",
+    "Impossible d'accéder directement au stockage",
+    "Only 1 accessory per item"
+  ],
+  "demoArmor": [
+    "conarm:leggings"
+  ]
+}

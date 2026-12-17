@@ -1,0 +1,18 @@
+{
+  "armormodifier": "sticky_armor",
+  "text": [
+    {
+      "text": "Coller des toiles d'araignée sur votre armure est moche, mais empêtrera quiconque vous touche."
+    }
+  ],
+  "effects": [
+    "Ralentit les ennemis qui vous attaquent directement",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

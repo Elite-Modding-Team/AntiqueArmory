@@ -1,0 +1,16 @@
+{
+  "armormodifier": "high_stride_armor",
+  "text": [
+    {
+      "text": "Grâce à une ingénierie de précision à base de pistons, vos bottes pourraient bénéficier d'un coup de pouce supplémentaire."
+    }
+  ],
+  "effects": [
+    "Augmente la hauteur des marches franchissables",
+    "Ne peut être appliqué qu'aux bottes",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:boots"
+  ]
+}

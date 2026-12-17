@@ -1,0 +1,17 @@
+{
+  "armormodifier": "dexterous_armor",
+  "text": [
+    {
+      "text": "Fixer ce gantelet de dextérité devrait augmenter globalement la vitesse d'attaque."
+    }
+  ],
+  "effects": [
+    "Augmente la vitesse d'attaque",
+    "Ne peut être appliqué qu'aux plastrons",
+    "Incompatible avec Télékinétique ou Puissance",
+    "Utilisation unique"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

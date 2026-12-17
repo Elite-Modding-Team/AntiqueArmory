@@ -1,0 +1,22 @@
+{
+  "armormodifier": "polished_armor",
+  "text": [
+    {
+      "text": "Toute armure a besoin d'un bon polissage de temps en temps. Vous ne voudriez pas la voir rouiller, n'est-ce pas ?"
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Applique à l'armure le même niveau de robustesse que le matériau utilisé."
+    }
+  ],
+  "effects": [
+    "Augmente le niveau de robustesse",
+    "La robustesse ajoutée dépend du matériau utilisé",
+    "Ne nécessite aucun modificateur"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}

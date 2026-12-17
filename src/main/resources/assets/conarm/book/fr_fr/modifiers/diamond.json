@@ -1,0 +1,20 @@
+{
+  "armormodifier": "diamond_armor",
+  "text": [
+    {
+      "text": "Ajouter un revêtement de diamant à une armure la rend plus résistante et augmente son pouvoir protecteur."
+    }
+  ],
+  "effects": [
+    "Durabilité supplémentaire",
+    "Légère augmentation de l'armure et de la robustesse",
+    "Utilisation unique",
+    "Fabuleux !"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

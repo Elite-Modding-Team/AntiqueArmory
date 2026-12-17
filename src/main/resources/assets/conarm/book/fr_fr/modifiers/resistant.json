@@ -1,0 +1,26 @@
+{
+  "armormodifier": "resistant_armor",
+  "text": [
+    {
+      "text": "Vous pouvez renforcer votre armure avec un peu de plaquage supplémentaire. C'est du solide."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Cela aide à se protéger de toutes sortes d'attaques."
+    }
+  ],
+  "effects": [
+    "Réduit les dégâts de toutes les attaques",
+    "Ne nécessite que 1 modificateur",
+    "Incompatible avec les autres résistances",
+    "Plusieurs niveaux"
+  ],
+  "demoArmor": [
+    "conarm:helmet",
+    "conarm:chestplate",
+    "conarm:leggings",
+    "conarm:boots"
+  ]
+}

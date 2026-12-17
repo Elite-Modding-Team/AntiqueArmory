@@ -1,0 +1,17 @@
+{
+  "armormodifier": "travel_slowfall_armor",
+  "text": [
+    {
+      "text": "Rendre votre cape plus aérodynamique devrait vous aider à tomber plus lentement et à amortir l'impact."
+    }
+  ],
+  "effects": [
+    "Celui qui la porte tombe plus lentement et ne subit pas de dégâts de chute",
+    "Active ou désactive la chute lente en appuyant sur une touche",
+    "Consomme de la durabilité lorsque la chute lente est active (même au sol)",
+    "1 seul accessoire par objet"
+  ],
+  "demoArmor": [
+    "conarm:chestplate"
+  ]
+}
